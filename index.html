@@ -8,9 +8,15 @@
 <meta name="theme-color" content="#fcf9f5">
 <link rel="canonical" href="https://j2u.tw/">
 <link rel="stylesheet" href="j2u-v10-style.css">
-<script defer src="j2u-v10-brands.js"></script><script defer src="j2u-v10-app.js"></script>
+<script defer src="j2u-v10-brands.js"></script><script defer src="j2u-v11-app.js"></script>
 <link rel="icon" href="j2u-v10-favicon.ico"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Kanit:200,400&amp;display=swap">
-<style>@media(max-width:800px){header #find{margin-left:auto}}</style>
+<style>@media(max-width:800px){header #find{margin-left:auto}}
+button.line,button.line:hover{padding:0;border:0;background:transparent;box-shadow:none;filter:drop-shadow(0 2px 2px #fff) drop-shadow(0 4px 7px #003d2433)}
+button.line img,article img.guide-line{filter:none;background:radial-gradient(ellipse 34% 26% at 50% 46%,white 98%,transparent 100%)}
+button.line img{width:96px;height:96px}
+article img.guide-line{width:56px;height:56px;margin:-6px 0}
+@media(max-width:800px){button.line img{width:80px;height:80px}article img.guide-line{width:50px;height:50px;left:-6px}button.line{right:7px;bottom:calc(6px + env(safe-area-inset-bottom))}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
@@ -22,9 +28,9 @@
 <div class="identity"><img width="150" height="200" src="j2u-v10-original-logo.png" alt="Japan to Your Closet"><h1>日本服飾代購</h1>
 <a href="#services" aria-label="往下看購物方式"><img src="j2u-v10-scroll-icon.png" width="20" alt=""></a></div>
 <button id="play" aria-label="暫停影片">Ⅱ</button></section>
-<section id="services"><h2>Shopping Guide<small>購物方式</small></h2><div class="steps"><article><img src="j2u-v10-service_1.png" alt="" width="44"><h3>1. 挑選商品</h3><p>從下列服飾類別中，任意點選品牌網站，瀏覽您喜愛的商品，也可從您習慣的網站中挑選！</p></article><article><img src="j2u-v10-service_2.png" alt="" width="44"><h3>2. 傳給闆娘</h3><p>將您想買的商品截圖拍照或複製連結，點選右下角LINE圖示，加入J2U官方帳號，將圖片或連結傳送給闆娘。</p><button class="ask inlineask">用 LINE 傳給闆娘</button></article><article><img src="j2u-v10-service_3.png" alt="" width="44"><h3>3. 完成購買</h3><p>J2U闆娘會回覆您商品新台幣售價，付款完成後，商品將空運來台，並寄送至您指定的超商或地址。</p></article></div></section>
+<section id="services"><h2>Shopping Guide<small>購物方式</small></h2><div class="steps"><article><img src="j2u-v10-service_1.png" alt="" width="44"><h3>1. 挑選商品</h3><p>從下列服飾類別中，任意點選品牌網站，瀏覽您喜愛的商品，也可從您習慣的網站中挑選！</p></article><article><img src="j2u-v10-line_chat.png" alt="LINE" class="guide-line" width="44"><h3>2. 傳給闆娘</h3><p>先將想買的商品截圖或複製連結，再點右下角的 LINE 綠色小泡泡，加入 J2U 官方帳號，把圖片或連結傳給闆娘。</p><button class="ask inlineask">用 LINE 傳給闆娘</button></article><article><img src="j2u-v10-service_3.png" alt="" width="44"><h3>3. 完成購買</h3><p>J2U闆娘會回覆您商品新台幣售價，付款完成後，商品將空運來台，並寄送至您指定的超商或地址。</p></article></div></section>
 <section id="shop"><h2>Brand Index<small>商品網站</small></h2>
-<div class="catalog"><label><i></i><input type="search" id="search" placeholder="搜尋品牌，如 MJ、COCO DEAL" aria-label="搜尋品牌" autocomplete="off"></label>
+<div class="catalog"><label><i></i><input type="search" id="search" placeholder="搜尋品牌，如 MAJESTIC LEGON" aria-label="搜尋品牌" autocomplete="off"></label>
 <div id="categories" aria-label="商品分類"></div>
 <div class="help"><span>找不到商品，或日本購物站打不開？</span><button id="alt" class="inlineask">請闆娘找款</button></div>
 <div id="quick"><span>品牌穿搭</span></div><p id="status" role="status"></p><div id="list"></div></div></section>
@@ -35,7 +41,7 @@
                       J2U直接提供包含國際運費關稅等所有費用的價格，不用擔心後續額外費用產生。<br><br>
                       商品皆由正式管道購入，絕非日單或原單，品質有保障。</p></div></section></main>
 <footer><a href="#home" class="mark">J<em>2</em>U™</a><a href="https://shopee.tw/jptoyou?categoryId=100016&amp;itemId=11567250231" target="_blank" rel="noopener">蝦皮賣場</a><a href="https://line.me/ti/p/@391ncepy" target="_blank" rel="noopener">LINE 官帳</a><small>Copyright © 2021 J2U™ | 日本服飾代購</small></footer>
-<button class="line ask"><img src="j2u-v10-line_chat.png" width="40" alt="">LINE 詢價</button>
+<button class="line ask" aria-label="LINE 詢價" title="LINE 詢價"><img src="j2u-v10-line_chat.png" width="96" height="96" alt=""></button>
 <dialog id="contact" aria-labelledby="ct"><button class="close" aria-label="關閉">×</button><h2 id="ct">LINE 詢價</h2>
 <p id="instructions">傳商品截圖、網址或品番給闆娘，附上想要的顏色和尺寸。</p>
 <img class="qr" src="j2u-v10-qr.png" width="168" alt="掃碼加入 J2U 官方 LINE">
