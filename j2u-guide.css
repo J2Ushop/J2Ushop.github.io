@@ -1,0 +1,26 @@
+header{background:#fff;gap:clamp(12px,3vw,38px);font-size:14px;white-space:nowrap}
+header .mark{margin-right:auto}
+main,footer{max-width:980px;margin:auto;padding:108px 5% 12px}
+.hero{text-align:center;background:linear-gradient(100deg,#fffaf3e8,#fff6f6eb),url(j2u-v10-clothesBackgroundSmall_v1.png) center/cover;padding:48px 18px;color:#744451;font-size:14px;letter-spacing:.08em}
+h1{margin:14px auto;font-size:clamp(28px,4.4vw,46px);line-height:1.23;color:#342a28;letter-spacing:.035em;text-indent:0;text-wrap:balance;overflow-wrap:anywhere}
+.story,section,.jump{max-width:680px;margin:36px auto}
+.story p{line-height:2;letter-spacing:.035em}
+h2{font-size:20px;text-align:left;margin:32px 0 12px;color:#874f5d;line-height:1.5}
+aside{margin:28px 0;padding:20px 24px;background:#fcf6f3;border-left:2px solid #d7aea5}
+aside h2{margin:0 0 6px;font-size:17px}
+.items,.jump{display:flex;flex-wrap:wrap;gap:8px}
+.items a,.jump a{padding:8px 15px;border:1px solid #e3d6cf;font-size:15px;min-height:44px}
+.warn{width:100%;font-size:15px;color:#824415}
+.story button{width:100%;margin-top:24px;border-radius:3px}
+.jump{justify-content:center;margin:24px auto}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.card{padding:16px 4px;border-bottom:1px solid #e6dcd7;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:18px;line-height:1.45}
+.card small{margin-top:4px;color:#805662;font-size:14px}
+.card:hover,.items a:hover,.jump a:hover{background:#fcf3f3;color:#814751}
+footer{padding:22px 5% 122px}
+button.line,button.line:hover{padding:0;border:0;background:transparent;box-shadow:none;filter:drop-shadow(0 2px 2px #fff) drop-shadow(0 4px 7px #003d2433)}
+button.line img{filter:none;background:radial-gradient(ellipse 34% 26% at 50% 46%,white 98%,transparent 100%);width:96px;height:96px}
+@media(max-width:800px){main{padding-top:80px}.hero{padding:34px 12px}button.line img{width:80px;height:80px}button.line{right:7px;bottom:calc(6px + env(safe-area-inset-bottom))}}
+@media(max-width:580px){header{gap:12px;font-size:13px}.cards{grid-template-columns:1fr}.jump a{padding:8px 10px;font-size:14px}.story,section{margin:26px auto}.card{font-size:17px}aside{padding:16px}.jump{display:grid;grid-template-columns:1fr 1fr;text-align:center}}
+@media(max-width:355px){header{gap:8px;font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.hero,.story{animation:unveil .65s var(--ease) both}.story{animation-delay:.1s}}
